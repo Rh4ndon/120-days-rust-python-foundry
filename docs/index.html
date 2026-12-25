@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rust + Python Systems Foundry</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Rust + Python Systems Foundry</h1>
+  <dl id="stats"></dl>
+  <progress id="bar" max="12000" value="0" aria-label="Total XP"></progress>
+  <nav>
+    <div id="tabs"></div>
+    <input id="search" type="search" placeholder="Search days" aria-label="Search days">
+    <button id="export">Export progress.json</button>
+    <label class="btn">Import progress.json<input id="import" type="file" accept=".json" hidden></label>
+  </nav>
+  <p id="status" role="status"></p>
+</header>
+<div class="layout">
+  <aside><ul id="days"></ul></aside>
+  <main id="lesson"></main>
+</div>
+<script src="curriculum.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
