@@ -1,5 +1,969 @@
 {
-  "day": 0,
-  "xp": 0,
-  "logs": {}
+  "day": 1,
+  "xp": 100,
+  "logs": {
+    "1": {
+      "done": true,
+      "completedOn": "2026-12-30",
+      "date": "2026-12-30",
+      "hardest_error": "cargo new ./ will create error once I use it on a current git",
+      "fix_summary": "use cargo init to initialize the rust project on the current directory",
+      "notes": "interesting startup"
+    },
+    "2": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "3": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "4": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "5": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "6": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "7": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "8": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "9": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "10": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "11": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "12": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "13": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "14": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "15": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "16": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "17": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "18": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "19": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "20": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "21": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "22": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "23": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "24": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "25": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "26": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "27": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "28": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "29": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "30": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "31": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "32": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "33": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "34": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "35": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "36": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "37": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "38": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "39": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "40": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "41": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "42": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "43": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "44": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "45": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "46": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "47": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "48": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "49": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "50": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "51": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "52": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "53": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "54": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "55": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "56": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "57": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "58": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "59": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "60": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "61": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "62": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "63": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "64": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "65": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "66": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "67": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "68": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "69": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "70": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "71": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "72": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "73": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "74": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "75": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "76": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "77": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "78": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "79": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "80": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "81": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "82": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "83": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "84": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "85": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "86": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "87": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "88": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "89": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "90": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "91": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "92": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "93": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "94": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "95": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "96": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "97": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "98": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "99": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "100": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "101": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "102": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "103": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "104": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "105": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "106": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "107": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "108": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "109": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "110": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "111": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "112": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "113": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "114": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "115": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "116": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "117": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "118": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "119": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    },
+    "120": {
+      "done": false,
+      "completedOn": "",
+      "date": "",
+      "hardest_error": "",
+      "fix_summary": "",
+      "notes": ""
+    }
+  },
+  "rank": "Novice Systems Apprentice",
+  "streak": 1,
+  "bosses": 0
 }
